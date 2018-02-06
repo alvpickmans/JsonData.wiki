@@ -19,7 +19,7 @@ The **JsonData** package is based on c# `Dictionaries`, providing a handful of m
 
 The *json* part of the package comes as the display method selected, making use of the Newtonsoft library to "render" the dictionaries into a frienly and readable output. It also provides methods to parse, read and write to other format types like CSV and XML, making the package quite useful to import data from different sources (including web!) to Dynamo and Revit.
 
-Go to the [Package Content](Package_Content.md) page for a more detailed explanation of the package's functionality and tools.
+Go to the [Package Content](Package_Content) page for a more detailed explanation of the package's functionality and tools.
 
 ## What's next
 
