@@ -3,4 +3,4 @@
 - [Package Content](Package-Content)
 
 ## Examples
-- [Basic-Example](pages/Basic-Example)
+- [Basic-Example](Basic-Example)
