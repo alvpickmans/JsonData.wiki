@@ -96,33 +96,33 @@ The tools provided along with the package are currently focused on handling and 
 | ![ToJsonFile]  | **ToJsonFile**: Writes the JsonObject or JsonArray to a json file.|
 | ![ToXMLFile]  | **ToXMLFile**: Writes the JsonObject or JsonArray to a XML file.|
 
-[ByKeysAndValues]: /JsonData/docs/assets/images/JsonData.Elements.JsonObject.ByKeysAndValues.Small.png
-[Add]: /JsonData/docs/assets/images/JsonData.Elements.JsonObject.Add.Small.png
-[FilterByKeyAndValue]: /JsonData/docs/assets/images/JsonData.Elements.JsonObject.FilterByKeyAndValue.Small.png
-[GetValueByKey]: /JsonData/docs/assets/images/JsonData.Elements.JsonObject.GetValueByKey.Small.png
-[JsonOptions]: /JsonData/docs/assets/images/JsonDataUI.JsonOptions.Small.png
-[Merge]: /JsonData/docs/assets/images/JsonData.Elements.JsonObject.Merge.Small.png
-[Remove]: /JsonData/docs/assets/images/JsonData.Elements.JsonObject.Remove.Small.png
-[SortByKeyValue]: /JsonData/docs/assets/images/JsonData.Elements.JsonObject.SortByKeyValue.Small.png
-[SortKeys]: /JsonData/docs/assets/images/JsonData.Elements.JsonObject.SortKeys.Small.png
-[Keys]: /JsonData/docs/assets/images/JsonData.Elements.JsonObject.Keys.Small.png
-[JsonObjectSize]: /JsonData/docs/assets/images/JsonData.Elements.JsonObject.Size.Small.png
-[Values]: /JsonData/docs/assets/images/JsonData.Elements.JsonObject.Values.Small.png
+[ByKeysAndValues]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Elements.JsonObject.ByKeysAndValues.Small.png
+[Add]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Elements.JsonObject.Add.Small.png
+[FilterByKeyAndValue]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Elements.JsonObject.FilterByKeyAndValue.Small.png
+[GetValueByKey]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Elements.JsonObject.GetValueByKey.Small.png
+[JsonOptions]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonDataUI.JsonOptions.Small.png
+[Merge]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Elements.JsonObject.Merge.Small.png
+[Remove]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Elements.JsonObject.Remove.Small.png
+[SortByKeyValue]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Elements.JsonObject.SortByKeyValue.Small.png
+[SortKeys]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Elements.JsonObject.SortKeys.Small.png
+[Keys]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Elements.JsonObject.Keys.Small.png
+[JsonObjectSize]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Elements.JsonObject.Size.Small.png
+[Values]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Elements.JsonObject.Values.Small.png
 
-[ByElements]: /JsonData/docs/assets/images/JsonData.Elements.JsonArray.ByElements.Small.png
-[Elements]: /JsonData/docs/assets/images/JsonData.Elements.JsonArray.Elements.Small.png
-[JsonArraySize]: /JsonData/docs/assets/images/JsonData.Elements.JsonArray.Size.Small.png
+[ByElements]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Elements.JsonArray.ByElements.Small.png
+[Elements]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Elements.JsonArray.Elements.Small.png
+[JsonArraySize]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Elements.JsonArray.Size.Small.png
 
-[CSVString]: /JsonData/docs/assets/images/JsonData.Utilities.Parse.CSVString.Small.png
-[JsonString]: /JsonData/docs/assets/images/JsonData.Utilities.Parse.JsonString.Small.png
-[JsonToCSV]: /JsonData/docs/assets/images/JsonData.Utilities.Parse.JsonToCSV.Small.png
-[JsonToXML]: /JsonData/docs/assets/images/JsonData.Utilities.Parse.JsonToXML.Small.png
-[XMLString]: /JsonData/docs/assets/images/JsonData.Utilities.Parse.XMLString.Small.png
+[CSVString]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Utilities.Parse.CSVString.Small.png
+[JsonString]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Utilities.Parse.JsonString.Small.png
+[JsonToCSV]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Utilities.Parse.JsonToCSV.Small.png
+[JsonToXML]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Utilities.Parse.JsonToXML.Small.png
+[XMLString]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Utilities.Parse.XMLString.Small.png
 
-[FromCSVFile]: /JsonData/docs/assets/images/JsonData.Utilities.Read.FromCSVFile.Small.png
-[FromJsonFile]: /JsonData/docs/assets/images/JsonData.Utilities.Read.FromJsonFile.Small.png
-[FromXMLFile]: /JsonData/docs/assets/images/JsonData.Utilities.Read.FromXMLFile.Small.png
+[FromCSVFile]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Utilities.Read.FromCSVFile.Small.png
+[FromJsonFile]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Utilities.Read.FromJsonFile.Small.png
+[FromXMLFile]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Utilities.Read.FromXMLFile.Small.png
 
-[ToCSVFile]: /JsonData/docs/assets/images/JsonData.Utilities.Write.ToCSVFile.Small.png
-[ToJsonFile]: /JsonData/docs/assets/images/JsonData.Utilities.Write.ToJsonFile.Small.png
-[ToXMLFile]: /JsonData/docs/assets/images/JsonData.Utilities.Write.ToXMLFile.Small.png
+[ToCSVFile]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Utilities.Write.ToCSVFile.Small.png
+[ToJsonFile]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Utilities.Write.ToJsonFile.Small.png
+[ToXMLFile]: https://github.com/alvpickmans/JsonData/blob/master/docs/assets/images/JsonData.Utilities.Write.ToXMLFile.Small.png
