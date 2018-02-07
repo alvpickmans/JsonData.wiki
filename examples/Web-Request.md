@@ -1,0 +1,12 @@
+Json format is heavily used on web APIs to share data across the internet. There are several platforms that have their APIs open to the world to use*.
+
+In this example a web request is sent to [MetaWeather](https://www.metaweather.com/api/) searching for *'london'*. The response is parsed to a JsonData element ([JsonArray](Package-Content/#jsonarray) in this case) and after looking for the *woeid* (this api's key Id for London), another web request is sent to get London's weather information.
+
+This last response is also parsed to a [JsonObject](Package-Content/#jsonobject).
+
+
+[[/assets/images/webRequest.png|align=center]]
+
+[Download](../blob/master/docs/assets/wiki/datasets/webRequest.zip) the dataset.
+
+A collaborative list of APIs can be found in [this Github repository](https://github.com/toddmotto/public-apis).
