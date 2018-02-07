@@ -76,7 +76,7 @@ The tools provided along with the package are currently focused on handling and 
 | ----- |:-----|
 | ![CSVString]  | **CSVString**: Parses a CSV formated string. It will return a list of JsonObjects. Error will be thrown if parser fails.|
 | ![JsonString]  | **JsonString**: Parses a json formated string. It will return JsonObject, JsonArray or other match that the parser can do from the input. Error will be thrown if parser fails.|
-| ![JsonToCSV]  | **JsonToCSV**: Converts a list of JsonObject to CSV string format. JsonObjects must have one level only (no other JsonObject or JsonArray as values), being the keys the header of the CSV string.Parses a CSV formated string. It will return a list of JsonObjects. Error will be thrown if parser fails.|
+| ![JsonToCSV]  | **JsonToCSV**: Converts a list of JsonObject to CSV string format. JsonObjects must have one level only (no other JsonObject or JsonArray as values), being the keys the header of the CSV string.|
 | ![JsonToXML]  | **JsonToXML**: Converts a JsonObject to XML string format. Parses a CSV formated string. It will return a list of JsonObjects. Error will be thrown if parser fails.|
 | ![XMLString]  | **XMLString**: Parses a xml formated string. It will return JsonObject, JsonArray or other match that the parser can do from the input. Error will be thrown if parser fails.|
 
