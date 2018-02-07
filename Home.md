@@ -1,8 +1,6 @@
 ## JsonData for Dynamo
 
-Welcome to the wiki page for the Dynamo package JsonData, a small but powerfull package to help you boost your workflow.
-
-JsonData is a [Dynamo](http://www.dynamobim.org) package providing improved methods to handle data on your graphs, helping to boost your workflows.
+Welcome to the wiki page for the Dynamo package JsonData, a small but powerfull set of tools to help you boost and streamline your workflow.
 
 ## Why *JsonData*?
 
@@ -17,7 +15,7 @@ After that I soon realized it could be easier by creating a Zero Touch package w
 
 The **JsonData** package is based on c# `Dictionaries`, providing a handful of methods to the user via custom nodes like addition, merging, sorting, filtering, etc.
 
-The *json* part of the package comes as the display method selected, making use of the Newtonsoft library to "render" the dictionaries into a frienly and readable output. It also provides methods to parse, read and write to other format types like CSV and XML, making the package quite useful to import data from different sources (including web!) to Dynamo and Revit.
+The *json* part of the package comes as the display method selected, making use of the Newtonsoft library to "render" the dictionaries into a friendly and readable output. It also provides methods to parse, read and write to other format types like CSV and XML, making the package quite useful to import data from different sources ([including web!](Web-Request)) to Dynamo and Revit.
 
 Go to the [Package Content](Package-Content) page for a more detailed explanation of the package's functionality and tools.
 
