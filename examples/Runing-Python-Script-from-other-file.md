@@ -38,6 +38,8 @@ Finally, having the retrieved script as input to the node `Python Script From St
 [[/assets/images/runningPython/step4.png|align=center]]
 
 
+[Download](../blob/master/docs/assets/wiki/datasets/runningPythonScriptFromOtherFile.zip) the dataset.
+
 ### Notes
 
 Currently Dynamo files are XML based format. With the coming release version 2.0, the Dynamo Team has made the decision of migrate to json structures. This workflow will work anyway, simply by replacing `FromXMLFile` to `FromJsonFile` and using the appropiate keys.
