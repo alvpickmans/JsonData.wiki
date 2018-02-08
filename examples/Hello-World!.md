@@ -1,5 +1,5 @@
 As simple as it can get, *Hello World!* example in **JsonData**.
 
-[/samples/wiki/images/helloWorld.png|align=center]
+![Hello World!](https://github.com/alvpickmans/JsonData/blob/master/samples/wiki/images/helloWorld.png)
 
-[Download](../blob/master/docs/assets/wiki/datasets/helloWorld.zip) the dataset.
+[Download](https://github.com/alvpickmans/JsonData/blob/master/docs/assets/wiki/datasets/helloWorld.zip) the dataset.
