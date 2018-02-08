@@ -5,4 +5,5 @@
 ## Examples
 - [Hello World!](Hello-World!)
 - [JsonData Sample](JsonData-Sample)
-- [Web Request](Web-Request)
+- [Simple-Web Request](Simple-Web-Request)
+- [Running Python Script from other File](Runing-Python-Script-from-other-file)
