@@ -13,7 +13,7 @@ As for now, .dyn files are XML formatted so reading and parsing to json format i
 
 ### 2. Getting all python nodes on file
 
-JsonObjects have the ability to be created or queried by the use of nested `keys`. If a `key` has dots on it (i.e. "`nested.key`"), the package will identify this as nested by default and try to access that nested element if querying or build a nested structre.
+JsonObjects have the ability to be created or queried by the use of nested `keys`. If a `key` has dots on it (i.e. "`nested.key`"), the package will identify this as nested by default and try to access that nested element if querying or build a nested structure.
 
 ![Getting python nodes](https://github.com/alvpickmans/JsonData/blob/master/samples/wiki/images/runningPython/step2.png)
 
